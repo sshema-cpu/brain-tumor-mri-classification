@@ -226,3 +226,14 @@ docs/_build/
 # - Model checkpoints
 # - Downloaded archives
 # - Credentials and API tokens
+
+# Final research project exclusions
+/1512427/
+/brain_tumor_data/
+/brain_tumor_results/
+/checkpoints/
+*.mat
+*.pth
+*.pt
+*.ckpt
+*.safetensors

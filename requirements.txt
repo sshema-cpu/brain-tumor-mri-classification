@@ -1,9 +1,12 @@
-   torch>=2.0
-   torchvision>=0.15
-   numpy
-   h5py
-   Pillow
-   scikit-learn
-   pandas
-   matplotlib
-   requests
+# Install a compatible torch/torchvision pair for your CPU or CUDA platform.
+# Recorded Colab versions: torch 2.14.1+cu130, torchvision 0.29.1+cu130.
+# Other exact versions were not recorded; this is a dependency list, not a lockfile.
+torch
+torchvision
+numpy
+pandas
+matplotlib
+scikit-learn
+h5py
+Pillow
+requests

@@ -1,0 +1,8 @@
+model,split,test_accuracy,test_macro_f1,recall_Meningioma,recall_Glioma,recall_Pituitary Tumor
+Majority class,patient-level,0.448,0.206,0.000,1.000,0.000
+Scratch CNN,patient-level,0.690,0.684,0.598,0.686,0.783
+ResNet-18,patient-level,0.886,0.874,0.848,0.952,0.817
+Scratch CNN (image split),image-level,0.709,0.687,0.523,0.748,0.791
+ResNet-18 (image split),image-level,0.976,0.973,0.963,0.977,0.986
+Scratch CNN (Geometric augmentation),patient-level,0.698,0.694,0.670,0.660,0.783
+ResNet-18 (Intensity augmentation),patient-level,0.879,0.866,0.804,0.963,0.817

@@ -1,0 +1,5 @@
+Augmentation,CNN_Val_Macro_F1,CNN_Best_Epoch,ResNet_Val_Macro_F1,ResNet_Best_Epoch
+None,0.632,24,0.946,2
+Geometric,0.644,12,0.955,8
+Intensity,0.609,18,0.963,7
+Combined,0.592,18,0.938,4
